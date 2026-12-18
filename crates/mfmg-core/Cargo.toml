@@ -1,0 +1,9 @@
+[package]
+name = "mfmg-core"
+description = "Règles et moteur de « Mon foie est mon glaive » (MFMG)"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
